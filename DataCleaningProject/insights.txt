@@ -1,0 +1,5 @@
+1. Movies are more common than TV Shows.
+2. Most content was released after 2010.
+3. Missing values existed mainly in director and cast columns.
+4. Duplicate records were removed.
+5. Content ratings TV-MA and TV-14 dominate the dataset.
